@@ -1,0 +1,39 @@
+@use '../../styles/media' as *;
+
+.wrapper {
+  overflow: hidden;
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: flex-start;
+
+  padding: 16px 0;
+  }
+
+.homeBtn {
+  cursor: pointer;
+  padding: 0;
+  border: none;
+  background: none;
+
+  img {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+.arrow {
+  width: 16px;
+  height: 16px;
+}
+
+.sectionName {
+  font-size: 14px;
+  color: #89939a;
+  text-transform: capitalize;
+
+  @include on-mobile {
+    font-size: 12px;
+  }
+}
